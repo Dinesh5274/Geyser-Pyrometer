@@ -138,7 +138,6 @@ Special thanks to everyone who supported this project.
 - Basic keyboard functionality.
 - No additional software installation required.
 
-
 ## 🎮 Game Overview
 
 Geyser Pyrometer is a browser-based 2D platform game that provides an interactive gaming experience.
