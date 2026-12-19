@@ -103,6 +103,14 @@ This project helps beginners understand the fundamentals of web development and 
 - Understanding basic game development.
 - Improving problem-solving skills.
 
+## 🌐 Browser Compatibility
+
+This game is designed to run in modern web browsers.
+
+- Google Chrome
+- Microsoft Edge
+- Mozilla Firefox
+
 ## 👩‍💻 About the Developer
 
 Developed by Kaviyasree K.
