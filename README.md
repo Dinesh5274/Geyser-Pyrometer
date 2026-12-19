@@ -64,6 +64,11 @@ The player can move and jump through the game environment while avoiding obstacl
 - Avoid obstacles.
 - Complete the game successfully.
 
+## 💻 Technologies Used
+
+- HTML – To create the game structure.
+- CSS – To design the game.
+- JavaScript – To develop game functionality.
 ## 👩‍💻 Developer
 **Kaviyasree K**
 
