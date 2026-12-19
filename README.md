@@ -95,6 +95,14 @@ This project helps beginners understand the fundamentals of web development and 
 3. Open the folder in your computer.
 4. Run the index.html file in Google Chrome.
 
+## 📚 Learning Outcomes
+
+- Understanding HTML structure.
+- Learning CSS styling.
+- Practicing JavaScript programming.
+- Understanding basic game development.
+- Improving problem-solving skills.
+
 ## 👩‍💻 Developer
 **Kaviyasree K**
 
