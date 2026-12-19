@@ -69,6 +69,13 @@ The player can move and jump through the game environment while avoiding obstacl
 - HTML – To create the game structure.
 - CSS – To design the game.
 - JavaScript – To develop game functionality.
+## ⌨️ Game Controls
+
+- Arrow Left – Move left.
+- Arrow Right – Move right.
+- Spacebar – Jump.
+- Follow the on-screen instructions to play.
+
 ## 👩‍💻 Developer
 **Kaviyasree K**
 
