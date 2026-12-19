@@ -1,0 +1,61 @@
+
+# 🎮 Geyser Pyrometer Game
+
+## 📌 About the Project
+Geyser Pyrometer is a simple 2D platform game developed using HTML, CSS, and JavaScript.
+
+The player controls a character and navigates through the game by jumping and avoiding obstacles.
+
+## 🎯 Objectives
+- Develop a simple 2D platform game.
+- Make the game interactive and fun.
+- Practice HTML, CSS, and JavaScript.
+- Improve basic game development skills.
+
+## 🛠️ Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+
+## 🎮 Game Features
+- Simple 2D gameplay
+- Player movement
+- Jumping mechanism
+- Interactive controls
+- Obstacle challenges
+
+## 📂 Project Structure
+
+```text
+geyser-pyrometer/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
+
+## 🚀 How to Run the Game
+
+1. Download or clone this repository.
+2. Open the project folder.
+3. Open `index.html` using Google Chrome.
+4. Start playing the game!
+
+## 🎮 Controls
+- Use the keyboard controls provided in the game to move and jump.
+
+## 📚 Learning Outcomes
+- Learned basic HTML structure.
+- Practiced CSS styling.
+- Understood JavaScript game logic.
+- Gained experience in developing a simple 2D game.
+
+## 👩‍💻 Developer
+**Kaviyasree K**
+
+MSc Data Science Student
+
+---
+
+⭐ Thank you for visiting my project!
