@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Geyser Pyrometer — 2D Volcanic Platformer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-shell">
+    <!-- Top Heads-Up Display (HUD) -->
+    <header class="hud" aria-label="Game status">
+      <div class="hud-brand">
+        <span class="brand-icon" aria-hidden="true">🌋</span>
+        <div>
+          <h1>Geyser Pyrometer</h1>
+          <p class="subtitle">Volcanic Thermal Survey</p>
+        </div>
+      </div>
+
+      <!-- Live Pyrometer Readout & Level Progress -->
+      <div class="hud-telemetry">
+        <div class="pyrometer-widget" id="pyrometerWidget" aria-live="polite">
+          <span class="pyro-label">PYROMETER</span>
+          <span class="pyro-reading" id="pyroReading">34°C</span>
+        </div>
+
+        <div class="progress-widget" aria-label="Level progress">
+          <div class="progress-header">
+            <span>LEVEL 1 PROGRESS</span>
+            <span id="progressText">0 / 3</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Score, Timer & Sound Controls -->
+      <div class="hud-stats">
+        <div class="stat-pill">
+          <span class="stat-label">TIME</span>
+          <span class="stat-value timer-value" id="timerValue">00:00</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-label">SCORE</span>
+          <span class="stat-value" id="scoreValue">0</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-label">BEST</span>
+          <span class="stat-value" id="bestValue">0</span>
+        </div>
+        <button id="soundToggle" class="icon-btn" type="button" title="Toggle sound effects" aria-label="Toggle sound effects">
+          🔊
+        </button>
+        <button id="hudRestartBtn" class="icon-btn" type="button" title="Restart game (R)" aria-label="Restart game">
+          🔄
+        </button>
+      </div>
+    </header>
+
+    <!-- Geyser Temperature Log Strip -->
+    <section class="geyser-strip" aria-label="Geyser temperature readings">
+      <div class="geyser-card geyser-cool" id="card-geyser-0">
+        <span class="geyser-dot"></span>
+        <div class="geyser-meta">
+          <span class="geyser-name">1. Azure Vent</span>
+          <span class="geyser-temp" id="temp-geyser-0">--- °C</span>
+        </div>
+      </div>
+      <div class="geyser-card geyser-warm" id="card-geyser-1">
+        <span class="geyser-dot"></span>
+        <div class="geyser-meta">
+          <span class="geyser-name">2. Amber Fumarole</span>
+          <span class="geyser-temp" id="temp-geyser-1">--- °C</span>
+        </div>
+      </div>
+      <div class="geyser-card geyser-hot" id="card-geyser-2">
+        <span class="geyser-dot"></span>
+        <div class="geyser-meta">
+          <span class="geyser-name">3. Crimson Caldera</span>
+          <span class="geyser-temp" id="temp-geyser-2">--- °C</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Game Canvas Container -->
+    <main class="stage-wrapper">
+      <canvas id="gameCanvas" width="960" height="540" aria-label="Geyser Pyrometer game canvas"></canvas>
+
+      <!-- Start Screen Overlay -->
+      <div class="overlay" id="startOverlay">
+        <div class="modal-card">
+          <div class="modal-badge">VOLCANIC FIELD EXPEDITION</div>
+          <h2>Geyser Pyrometer</h2>
+          <p class="modal-desc">
+            Guide our scientist across the erupting volcanic canyon, leap over molten lava obstacles,
+            and measure all <strong>3 geysers</strong> in Celsius using your infrared pyrometer!
+          </p>
+          <div class="legend-grid">
+            <div class="legend-item">
+              <div class="key-group"><kbd>A</kbd> <kbd>D</kbd> or <kbd>←</kbd> <kbd>→</kbd></div>
+              <span>Move Left / Right</span>
+            </div>
+            <div class="legend-item">
+              <div class="key-group"><kbd>W</kbd> / <kbd>↑</kbd> / <kbd>Space</kbd></div>
+              <span>Jump</span>
+            </div>
+            <div class="legend-item">
+              <div class="key-group"><kbd>E</kbd></div>
+              <span>Measure Temperature (°C)</span>
+            </div>
+            <div class="legend-item">
+              <div class="key-group"><kbd>R</kbd></div>
+              <span>Restart Level</span>
+            </div>
+          </div>
+          <button id="startBtn" class="primary-btn" type="button">Start Expedition</button>
+        </div>
+      </div>
+
+      <!-- Game Over / Winning Overlay -->
+      <div class="overlay hidden" id="endOverlay">
+        <div class="modal-card" id="endCard">
+          <div class="modal-badge" id="endBadge">EXPEDITION HALTED</div>
+          <h2 id="endTitle">Game Over!</h2>
+          <p class="modal-desc" id="endMessage">Watch out for the molten lava!</p>
+
+          <div class="summary-row">
+            <div class="summary-box">
+              <span class="summary-label">Final Score</span>
+              <span class="summary-num" id="finalScore">0</span>
+            </div>
+            <div class="summary-box">
+              <span class="summary-label">Time</span>
+              <span class="summary-num" id="finalTime">00:00</span>
+            </div>
+            <div class="summary-box">
+              <span class="summary-label">Geysers Logged</span>
+              <span class="summary-num" id="finalGeysers">0 / 3</span>
+            </div>
+          </div>
+
+          <div class="modal-actions">
+            <button id="restartBtn" class="primary-btn" type="button">Restart Mission</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Responsive Touch Controls (shown on touch / narrow screens) -->
+    <div class="touch-controls" aria-label="Touch controls">
+      <div class="touch-group">
+        <button class="touch-btn" id="touchLeft" type="button" aria-label="Move Left">◀</button>
+        <button class="touch-btn" id="touchRight" type="button" aria-label="Move Right">▶</button>
+      </div>
+      <div class="touch-group">
+        <button class="touch-btn touch-scan" id="touchMeasure" type="button" aria-label="Measure Temperature">🌡️ E</button>
+        <button class="touch-btn touch-jump" id="touchJump" type="button" aria-label="Jump">▲ JUMP</button>
+      </div>
+    </div>
+
+    <!-- Bottom Controls Bar -->
+    <footer class="controls-bar">
+      <span><kbd>←</kbd><kbd>→</kbd> / <kbd>A</kbd><kbd>D</kbd> Move</span>
+      <span><kbd>↑</kbd> / <kbd>W</kbd> / <kbd>Space</kbd> Jump</span>
+      <span><kbd>E</kbd> Measure Geyser (°C)</span>
+      <span><kbd>R</kbd> Restart</span>
+      <span class="tip-text">Measure all 3 geysers quickly for a speed bonus!</span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
