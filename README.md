@@ -111,6 +111,14 @@ This game is designed to run in modern web browsers.
 - Microsoft Edge
 - Mozilla Firefox
 
+## 🔮 Future Enhancements
+
+- Add more game levels.
+- Improve game graphics.
+- Introduce new obstacles.
+- Add sound effects.
+- Improve the user experience.
+
 ## 👩‍💻 About the Developer
 
 Developed by Kaviyasree K.
