@@ -131,6 +131,12 @@ Thanks to the learning resources and online documentation that helped in develop
 
 Special thanks to everyone who supported this project.
 
+## 📋 Requirements
+
+- A computer or laptop.
+- A modern web browser.
+- Basic keyboard functionality.
+- No additional software installation required.
 ## 👩‍💻 About the Developer
 
 Developed by Kaviyasree K.
