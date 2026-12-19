@@ -53,6 +53,10 @@ geyser-pyrometer/
 - ## 🚀 Project Development
 This project is developed using HTML, CSS, and JavaScript.
 
+## 🎮 Gameplay
+
+The player can move and jump through the game environment while avoiding obstacles.
+
 ## 👩‍💻 Developer
 **Kaviyasree K**
 
