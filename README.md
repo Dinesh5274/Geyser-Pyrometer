@@ -103,10 +103,13 @@ This project helps beginners understand the fundamentals of web development and 
 - Understanding basic game development.
 - Improving problem-solving skills.
 
-## 👩‍💻 Developer
-**Kaviyasree K**
+## 👩‍💻 About the Developer
+
+Developed by Kaviyasree K.
 
 MSc Data Science Student
+
+This project is created as a learning experience in web development and game development.
 
 ---
 
