@@ -88,6 +88,13 @@ The player can move and jump through the game environment while avoiding obstacl
 
 This project helps beginners understand the fundamentals of web development and simple 2D game creation using HTML, CSS, and JavaScript.
 
+## ⚙️ Installation
+
+1. Download the project files.
+2. Extract the project folder.
+3. Open the folder in your computer.
+4. Run the index.html file in Google Chrome.
+
 ## 👩‍💻 Developer
 **Kaviyasree K**
 
