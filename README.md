@@ -119,6 +119,12 @@ This game is designed to run in modern web browsers.
 - Add sound effects.
 - Improve the user experience.
 
+## 📌 Project Status
+
+The project is currently developed as a beginner-friendly 2D browser game.
+
+Further improvements and features can be added in future updates.
+
 ## 👩‍💻 About the Developer
 
 Developed by Kaviyasree K.
