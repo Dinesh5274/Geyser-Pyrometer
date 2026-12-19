@@ -57,6 +57,13 @@ This project is developed using HTML, CSS, and JavaScript.
 
 The player can move and jump through the game environment while avoiding obstacles.
 
+## 🎯 Game Objectives
+
+- Control the player.
+- Jump across platforms.
+- Avoid obstacles.
+- Complete the game successfully.
+
 ## 👩‍💻 Developer
 **Kaviyasree K**
 
