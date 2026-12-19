@@ -76,6 +76,14 @@ The player can move and jump through the game environment while avoiding obstacl
 - Spacebar – Jump.
 - Follow the on-screen instructions to play.
 
+## ✨ Features
+
+- Easy-to-use game interface.
+- Simple player controls.
+- Interactive gaming experience.
+- Lightweight browser-based game.
+- Built using basic web technologies.
+
 ## 👩‍💻 Developer
 **Kaviyasree K**
 
