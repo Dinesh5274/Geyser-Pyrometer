@@ -150,6 +150,10 @@ Geyser Pyrometer is a browser-based 2D platform game that provides an interactiv
 - Practice frontend development.
 - Build a playable browser game.
 
+## ✅ Final Update
+
+The Geyser Pyrometer project includes HTML, CSS, and JavaScript files. The project is maintained on GitHub for future improvements and development.
+
 ## 👩‍💻 About the Developer
 
 Developed by Kaviyasree K.
