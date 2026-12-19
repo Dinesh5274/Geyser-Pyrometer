@@ -84,6 +84,10 @@ The player can move and jump through the game environment while avoiding obstacl
 - Lightweight browser-based game.
 - Built using basic web technologies.
 
+## 📖 Project Purpose
+
+This project helps beginners understand the fundamentals of web development and simple 2D game creation using HTML, CSS, and JavaScript.
+
 ## 👩‍💻 Developer
 **Kaviyasree K**
 
