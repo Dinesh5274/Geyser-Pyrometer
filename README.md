@@ -50,6 +50,8 @@ geyser-pyrometer/
 - Practiced CSS styling.
 - Understood JavaScript game logic.
 - Gained experience in developing a simple 2D game.
+- ## 🚀 Project Development
+This project is developed using HTML, CSS, and JavaScript.
 
 ## 👩‍💻 Developer
 **Kaviyasree K**
