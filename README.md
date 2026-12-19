@@ -125,6 +125,12 @@ The project is currently developed as a beginner-friendly 2D browser game.
 
 Further improvements and features can be added in future updates.
 
+## 🙏 Acknowledgements
+
+Thanks to the learning resources and online documentation that helped in developing this project.
+
+Special thanks to everyone who supported this project.
+
 ## 👩‍💻 About the Developer
 
 Developed by Kaviyasree K.
